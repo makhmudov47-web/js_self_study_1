@@ -7,7 +7,7 @@ let profiles = [
     {
         name:`Constantin`,
         age:29,
-        occupation:`Web-designer`
+        occupation:`front-end developer`
     },
     {
         name:`Dava`,
@@ -18,18 +18,16 @@ let profiles = [
         name:`Damir`,
         age:33,
         occupation:`teacher`
-    },
+    }
 ];
 
 let OldAged = []
 let youngsetrs = []
+let ItDevelopers =[]
+let others = []
 
 
-// for ( let array of profiles) {
-//     if(array.age > 25 ) {
-//         old_aged.push(array)
-//     }
-// }
+
 
 for (const element of profiles) {
     if(element.age > 25 ) {
@@ -38,17 +36,16 @@ for (const element of profiles) {
         youngsetrs.push(element.name)
     }
 
-    switch (key) {
-        case value:
-            
-            break;
-    
-        default:
-            break;
-    }
+   if (element.occupation == `front-end developer`) {
+    ItDevelopers.push(element.name)
+   } else {
+    others.push(element.name)
+   }
     
 }
 
 console.log(OldAged)
 console.log(youngsetrs)
+console.log(ItDevelopers)
+console.log(others)
 
